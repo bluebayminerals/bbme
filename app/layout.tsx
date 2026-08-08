@@ -4,7 +4,7 @@ import './globals.css'
 import './motion.css'
 
 export const metadata: Metadata = {
-  title: 'Northstar — Kerala Field Intelligence',
+  title: 'BBME — Kerala Field Intelligence',
   description: 'Explore the businesses, people and routes shaping Kerala through ground and aerial intelligence.',
   generator: 'v0.app',
   icons: {
