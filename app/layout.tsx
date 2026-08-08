@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Northstar — Kerala Field Intelligence',
-  description: 'Explore the businesses, people and routes shaping Kerala through ground and aerial intelligence.',
+  title: 'Blue Bay Minerals — Stone with a point of view',
+  description: 'Rare mineral surfaces and considered objects, sourced directly from the landscapes that made them.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -39,7 +39,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="bg-background">
       <body className="antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
