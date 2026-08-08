@@ -6,7 +6,7 @@ import { useMemo, useState } from 'react'
 import { ArrowRight, Bot, BriefcaseBusiness, Check, ChevronRight, CircleAlert, FileJson, Globe2, MapPin, Menu, Network, Search, Send, ShieldCheck, Sparkles, X } from 'lucide-react'
 
 const nav = [
-  ['/', 'Overview'], ['/marketplace', 'Marketplace'], ['/trade-desk', 'Trade desk'], ['/connectors', 'Connectors'], ['/import-export', 'Import / export'], ['/prompt-lab', 'Prompt lab'], ['/map', 'Live map'], ['/assistant', 'Assistant'], ['/careers', 'Careers'], ['/journal', 'Journal'],
+  ['/', 'Overview'], ['/intelligence', 'Intelligence'], ['/marketplace', 'Marketplace'], ['/trade-desk', 'Trade desk'], ['/connectors', 'Connectors'], ['/import-export', 'Import / export'], ['/prompt-lab', 'Prompt lab'], ['/map', 'Live map'], ['/assistant', 'Assistant'], ['/careers', 'Careers'], ['/journal', 'Journal'],
 ]
 const records = [{ id: 'BBM-001', name: 'Blue Bahia Quartzite', status: 'Verified', note: 'Origin record · Kerala coast' }, { id: 'BBM-014', name: 'Packing list template', status: 'Review', note: 'Trade document · schema v1' }, { id: 'BBM-022', name: 'FSSAI API sandbox', status: 'Demo', note: 'Local fixture · not official access' }]
 const connectors = [{ name: 'MCP resources', icon: Bot, detail: 'Grounded tools and read-only resources for agents.' }, { name: 'OpenAPI / REST', icon: Network, detail: 'Versioned endpoints for applications and partners.' }, { name: 'Signed webhooks', icon: Send, detail: 'Replay-safe events for shipment and review updates.' }, { name: 'Vercel Connect', icon: ShieldCheck, detail: 'Managed credentials when a provider is connected.' }]
