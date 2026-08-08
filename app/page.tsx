@@ -1,5 +1,5 @@
-import { TradeCommandCenter } from '@/components/trade-command-center'
+import { PlatformApp } from '@/components/platform-app'
 
 export default function Home() {
-  return <TradeCommandCenter />
+  return <PlatformApp />
 }

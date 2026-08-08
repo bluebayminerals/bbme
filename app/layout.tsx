@@ -3,8 +3,12 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Blue Bay Minerals — Stone with a point of view',
-  description: 'Rare mineral surfaces and considered objects, sourced directly from the landscapes that made them.',
+  title: 'Blue Bay Minerals — India to the world, verified by design',
+  description: 'A grounded trade operating system for Indian minerals, sourcing, agents, import/export workflows and verified provenance.',
+  metadataBase: new URL('https://bluebayminerals.com'),
+  alternates: { canonical: '/' },
+  openGraph: { title: 'Blue Bay Minerals — India to the world', description: 'Verified mineral sourcing and trade workflows from India to the world.', type: 'website' },
+  twitter: { card: 'summary_large_image', title: 'Blue Bay Minerals', description: 'Verified mineral sourcing and trade workflows.' },
   generator: 'v0.app',
   icons: {
     icon: [
